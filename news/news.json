@@ -1,12 +1,48 @@
 {
-  "updated_at": "2026-12-04T03:45:32.325873+00:00",
+  "updated_at": "2026-12-04T13:50:42.055880+00:00",
   "topics": {
     "海上保安庁": [
+      {
+        "title": "【お知らせ】海上保安庁との共同訓練について - 防衛省",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44N3MzYkg2bXg2Z1ZuR3FQa2pnSzQyWlpDbGtOaFVPZlJIV0J4M2ExSm1WTExqTHVLMTBYQVM4NThoVS03Y2hrb2JfXzM2Vm1oakFQTlVmWG9LbE1FMXowTQ?oc=5",
+        "date": "Fri, 04 Dec 2026 05:11:41 GMT",
+        "source": "防衛省"
+      },
       {
         "title": "海上保安官が拳銃の扱いや制圧術、人命救助の訓練成果を競う「警備救難競技全国大会」開かれる 海上保安庁 - Yahoo!ニュース",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16U1luQXFGT3FqMk8tSHJNNC1BbTI3dC1Hb0d2T0tjOGNfTjlMdWxPd3duR1NzWmtpZXVIcm5GS2VCNGlqNkNLLUxyUXNUcWZGbHhFbVFsOFpKWTVlSFV4eTdaNHlwMXduOWpRcHR5TG5HcWFtZGt3OVZEb1dBTU0?oc=5",
         "date": "Wed, 02 Dec 2026 11:30:53 GMT",
         "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "水島港でプレジャーボート1隻が燃料切れ 航行不能に 岡山・倉敷市 - KSBニュース",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxWGRfRTFYYVA0LXNGN0NrUTdSaEd0Mk1SbERmOHdjRmdUTnRBamhTZ2o0SnBVLU1XTmJvYUNwZEttNWFFd3lLVTA0aXdaWm4w?oc=5",
+        "date": "Fri, 04 Dec 2026 08:38:00 GMT",
+        "source": "KSBニュース"
+      },
+      {
+        "title": "アワビ密漁疑い、男２人逮捕／青森海保 - デーリー東北",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lalpvZGRWMFFfdENYenowZTF3VGtoMVJMWXAxN0hCc0hOVHQ4MzZRVVV1X0VZa0lWRTAtRU9POE1JODdMUTd3OEhlanVvX0pKd2RuamQ1Y3d5a0dvTFBvMk82bTZIQW8?oc=5",
+        "date": "Fri, 04 Dec 2026 10:00:13 GMT",
+        "source": "デーリー東北"
+      },
+      {
+        "title": "憧れの「海猿」へ一歩 清水海上保安部に新人潜水士、古谷さんが初訓練 - 中日新聞Web",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YRnhhQW9nSEprc1dlMVZkZnZOem13OUJRWkZVUjZiZ0ROWDdCdlBBeVozNlNlNFdwdGYwRUwwZkdiMlBST0lQVFJibE9aVUE5ZjA3QUZsSGZuZ0EtSURZUF9hUlRmS0FBeXNn?oc=5",
+        "date": "Thu, 03 Dec 2026 20:05:00 GMT",
+        "source": "中日新聞Web"
+      },
+      {
+        "title": "今日も下井草で街宣！ - 選挙ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CMUlqeU5DNTVWMVBvQnhTWlEzd3FXRFpWRjlkNmVDV1NYcnVKd2I1eU1KTzl0cU5PVnZIaUhPRDFqU1VfQXo0bXJvWU9WNmRwUTQ1WUJEZm9TNUtsRGZN?oc=5",
+        "date": "Fri, 04 Dec 2026 13:49:18 GMT",
+        "source": "選挙ドットコム"
+      },
+      {
+        "title": "青森港内でアワビ112個を密漁した疑い 青森市の34歳の男2人を現行犯逮捕・送検 青森海保 - 日テレNEWS NNN",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSnJjNjVORjVjUTQ0Nk1kY0VNcGI4eHpETHc1OExvRGE0bWhiZVNtdkdYeU9qOWx4SW1NRzlkVDk2QkJUS3U3VkpDMUdKUno4Y3pMeWRpNW1QLWJvYVRGR21uQVJjUVZUQi1MTC1OVjUwODBTNU9uZEtQVHl4S211ejRXOVd1ekk?oc=5",
+        "date": "Fri, 04 Dec 2026 05:14:00 GMT",
+        "source": "日テレNEWS NNN"
       },
       {
         "title": "定期船15日連続欠航、飛島に医薬品を輸送 酒田海保 - 山形新聞",
@@ -15,60 +51,60 @@
         "source": "山形新聞"
       },
       {
-        "title": "「自力で岸まで泳いだ」沖合で転覆したミニボート 海上保安部が所有者を捜索していたが無事を確認 大分 - TOSオンライン",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PQjU1UWZQeEtKR0lyWXpaZko0V1I4UjRPTHdVenRlcUt2cVZraUdsLUFSTVJCeGxURW8xZlQ0TUdQWEIxRzJ4X3VITC1uTE9MUlEzR2p4UWRscm1q?oc=5",
-        "date": "Fri, 04 Dec 2026 02:50:00 GMT",
-        "source": "TOSオンライン"
+        "title": "船を港に不法に投棄疑いで4人を書類送検へ 三重 尾鷲 - NHKニュース",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yQ0lNTFB0aTlTaDB1ZG80Tk1INWp5S21VdWNlM2tQT3dxZEFNa3ZEVE1nT2tUcFdCajk1X3RaNmdjeWNIV0swaTZ6QXVsOVFXaEVhRHVMeTBBTW9Uczhr?oc=5",
+        "date": "Fri, 04 Dec 2026 10:37:55 GMT",
+        "source": "NHKニュース"
       },
       {
-        "title": "酒田海上保安部が飛島へ医薬品を緊急輸送 悪天候で定期船の欠航続く - YTS山形テレビ",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16Q0lkWFRGWlZpeGh4WTlGejE2VDRpQ015NGR1VW9Xc2pwVjNPdzZyV2g2VXc4dVkyQUxoaHI4bkJyUElkUkpPUmhXZTdibWtC?oc=5",
-        "date": "Thu, 03 Dec 2026 06:40:57 GMT",
-        "source": "YTS山形テレビ"
-      },
-      {
-        "title": "定期船15日連続欠航、飛島に医薬品を輸送 酒田海保 - au Webポータル",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ncW4xRFJnakRKNFctTjBzc3hPOUlVb3FYOXVoRGROYnhMOHdOYktNcFhEeTFBMEoxNmNySGNiTnhoSDM0VVhjdmNsWmY4OUNSMlI3d1dUVXppc3haWlhMYWJlUks3REt0alhjSmpB?oc=5",
-        "date": "Fri, 04 Dec 2026 00:11:27 GMT",
-        "source": "au Webポータル"
-      },
-      {
-        "title": "15日連続欠航・定期船とびしま...医薬品12人分・酒田海保の巡視艇で飛島へ緊急搬送 山形・酒田市｜ニュース - さくらんぼテレビ",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xdlFpMEpmNlhDM3B3NTFfdk55MzA0Y3ZUZ1RSQUxWUlEyQk8xRmxNTERUc1piVFNJR3lZNFJqX1hrbGRhMlRWb3oyVXdEYnk2WHJCTDB3dGFxaG9zcG02cHplVDV1SHdaUUpUTkRmMnlJdkE?oc=5",
-        "date": "Thu, 03 Dec 2026 09:48:00 GMT",
-        "source": "さくらんぼテレビ"
-      },
-      {
-        "title": "定期船15日連続欠航、飛島に医薬品を輸送 酒田海保 - 47NEWS",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43SHRzTnNGTHNzbGprNklIc2dfa3hZMVBfa0hSSjBkbDV1NWJWWlZHRjEtTXF0NXo4ZjhMbVY5TkI4alRKMVpYUWk5aw?oc=5",
-        "date": "Fri, 04 Dec 2026 00:11:27 GMT",
-        "source": "47NEWS"
-      },
-      {
-        "title": "「イカ釣り漁に出た漁船が戻ってこない」と海保に通報、１時間後に船発見も船長おらず…海に転落か - 読売新聞",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oOEk0YzhrU29LbndQZ3Q5bjNkYU5lZkVQQ08zR1hDVU9VWjcwTXRjT09VSGRBY1p3cndtUFBOSl9RVlNnc0xha2xzYTUxYWNxS2xNczFZVENKNnV0MTJhVDQ0T3puZGlYZmZXejVjWkk3NnRYVkZz?oc=5",
-        "date": "Fri, 04 Dec 2026 02:43:00 GMT",
-        "source": "読売新聞"
-      },
-      {
-        "title": "アワビ158個、六ケ所で密漁か 八戸海保が男逮捕｜青森ニュース｜Web東奥 - 東奥日報社",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XeDM0TTF2VW9PQzVadU9HRm5hNUZfMXhOcWZfanVGYjhDYm5zQkdrRWM1TzIwLVFNWldEcUxEVDd6eDVvYl9zeVpZMTM5QlhIa01BMzI1TWY?oc=5",
-        "date": "Thu, 03 Dec 2026 05:43:00 GMT",
-        "source": "東奥日報社"
-      },
-      {
-        "title": "海保の巡視艇「ゆふぎり」が浸水…修理断念 当直を配置せず、機関室の「弁の閉鎖指示」怠る 職員2人を懲戒処分 - TBS NEWS DIG",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xMUtNVjgyLTNwc0xUZjN1MWNxRV9HMi14S2lKOEl5X3ZNNGtjUEo4V05BSVozZXZWaWFITnlNaElmaTI2OXJvaFRENFd2WkhnZXRIZWpucw?oc=5",
-        "date": "Fri, 20 Nov 2026 08:00:00 GMT",
+        "title": "アワビ密漁１１２個を密漁か 自営業と無職の男２人を巡回中の海保職員が現行犯逮捕 海に潜らず道具使って大ぶりのあわびを選別してとったか 青森海保 - TBS NEWS DIG",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wdEp1YkJJNEs1MjJIVHJuSEM1TkRWQVJrSkI5TzdkY2VISmdETDdYdXJSRTE1a3RFUUZSV3ZoeFluWXg3eUx4WElYcEdjanF4VkRLQlVSSQ?oc=5",
+        "date": "Fri, 04 Dec 2026 07:33:00 GMT",
         "source": "TBS NEWS DIG"
       }
     ],
     "尖閣諸島": [
       {
+        "title": "ロシア艦艇が尖閣諸島周辺の接続水域を航行 ヘリの離陸も確認 - NHKニュース",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RMUNmc2kwQUM1eWJrek9HUjM4QzJBUUVUZ2RIWFdRV1poSE5OenVrSWJ0RHBEWVNoQkh0d2pRaGFCRjQ4VjB0UzhMV29VOUJyVVh5WHBMWXdubDZGYl9r?oc=5",
+        "date": "Fri, 04 Dec 2026 09:39:46 GMT",
+        "source": "NHKニュース"
+      },
+      {
         "title": "沖縄・尖閣周辺に中国船、41日連続 機関砲を搭載した4隻 - 産経ニュース",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yWVhYQXFwYXNNWWRZT1JOb1Qxdk9vQVhOcFlSU21CWExwZUY3b0wwQVlRU2d6VXJvcHZyUERtUk5RUmZqMHZkdlBTc2NadE0ybEc2VThjNUdYNDYxU0VsSWxzM3dJT3dkN0ZUWjA4d3dtdE9EcWc?oc=5",
         "date": "Fri, 04 Dec 2026 01:35:58 GMT",
         "source": "産経ニュース"
+      },
+      {
+        "title": "尖閣アカマチ水揚げ 返礼品、漁業者「自由に行ければ」（沖縄八重山日報） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WY0R1NWZHYTltb1U1OVNUQ0VER1lGQzJIQzIzQ016elpNMklRVC1TWFlGMWlNMVlRTi1tcElpZmI4TXEwdWF3YTVpM0duTEwteEFwakpJa2pEdkdwMk5tamV3ZjB4TjhRRmE4ZWZNc2tWb0ZmUWZxTkdnRDg1S1E?oc=5",
+        "date": "Wed, 02 Dec 2026 01:33:14 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "尖閣アカマチ水揚げ 返礼品、漁業者「自由に行ければ」 (沖縄八重山日報) - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGtvMWRqMWNTLXFIR3I1d3czQWRmLURSTWh3YTlZejlqUFlFN1VqVXhNX3gxdDk5c2F2bUVXR2NjcGFBbTJzOWdkYTA1YmprQXp6bkswZ3E5aHA4anBrcjZtT1FuNzZ2eXBNSEZDRDd6b3hQSFVfa2QzTzUwdGxLVHNXRFctVk10NkVmSThB?oc=5",
+        "date": "Wed, 02 Dec 2026 01:33:14 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "沖縄・尖閣諸島周辺に4隻の中国船 40日連続、いずれも機関砲搭載 海保巡視船が警告 - 産経ニュース",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzNGRLZGZFZVZ3R2doNU5HZldNblpRRjFic2dvZ0QyRXk5ZEgxTkJlQ0JNYlE0djNyMGdSbjhPZDdPRmpBZTZVc3djZ2ptay1GVDNOWXlnSS1NaWR2dUJBdjRMVzdzbWwyNF9WNmNOZFh1MGY4WXc?oc=5",
+        "date": "Thu, 03 Dec 2026 02:05:31 GMT",
+        "source": "産経ニュース"
+      },
+      {
+        "title": "尖閣周辺に中国船4隻 39日連続航行（沖縄八重山日報） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zSThWS0pib2JBSllDdjh2UWpIbEhtc1BQWjBIQkVLWmxpblZxY295dWZwVWtjNWl3M0hpekpuaXAzWFFKWjVWQ1JkX0liX0RIeWhuNzhMNVZoRVhKeXZmMWFkcUNTblBxQkl3MzRwak4tam04YmczTHUyS25peUU?oc=5",
+        "date": "Wed, 02 Dec 2026 01:30:38 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "小泉防衛相、予算確保へ牽制「尖閣監視、災害派遣できないこと起こしてならない」（産経新聞） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiQjd5MlZBcTRabzZwVDJTMVFockhrOWdHQVZhMDYwNWdjcjhMYURZWG1iUFFlel9yeXlCUFpvMTBCMDNsYjhUYXlHSm1Mb1NMaGFiNE9aaU56Zl9PaFYxc1pyTDdETUw4RnA4aVZpckZfdmVaR0JXdUhDQVc4dlE?oc=5",
+        "date": "Tue, 01 Dec 2026 03:44:48 GMT",
+        "source": "Yahoo!ニュース"
       },
       {
         "title": "尖閣周辺で活動常態化 十一管本部長「予断許さず」 ７年連続300日超 中国海警船 - 沖縄八重山日報",
@@ -83,46 +119,10 @@
         "source": "Yahoo!ニュース"
       },
       {
-        "title": "沖縄 尖閣諸島沖 領海侵入した中国海警局船2隻 領海を出る - NHKニュース",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsYjNKOGFXWWhOSkNKbnl2WVdsVmJ2eU9OTGd4SFg3cjZUVzJBb0xsVHRLdGFVckxmR3JLUmZVZ2FtQmVKa0lHZkljWndIczV3bUpqX1F4aHJjN0NLT2Q0?oc=5",
-        "date": "Fri, 27 Nov 2026 13:46:00 GMT",
-        "source": "NHKニュース"
-      },
-      {
-        "title": "中国、日本が「主権侵害」と非難 尖閣諸島周辺の海警船めぐり - AFPBB News",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9feXVSWWFZR3pWUnZuMlRTSGxPTzBoM3FMOE5yemlNeEo4OUg4QW1BZ2hlUkpEdldjVjBXSmdPSDg1UWY3WVd3YndiZkNnZGZuOEHSAVRBVV95cUxNcUxQQnlyeExqME5VRWZETWdCMXZYU21Sdk9VeE1PcW9tVGxPQ3VjeG4yaHY0TnlIVThtR1FlODY4RHRHWlIwV1BWaWJZcWpCQWtYZUo?oc=5",
-        "date": "Thu, 26 Nov 2026 09:07:25 GMT",
-        "source": "AFPBB News"
-      },
-      {
-        "title": "尖閣周辺に中国船４隻 ３７日連続航行、海保が警戒監視 - miyakoshinpo.com",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9rTFhOaWsxdTByeXZoczJaNGV5RnF6ZGc5Rl9Senhmbmpld0c3YllPSnNKbGhiRzVvWEUtazNrM2tVTkMwWXc?oc=5",
-        "date": "Mon, 30 Nov 2026 13:59:06 GMT",
-        "source": "miyakoshinpo.com"
-      },
-      {
         "title": "沖縄県石垣市の尖閣諸島沖に侵入した中国海警局の船２隻、領海を出る：地域ニュース - 読売新聞",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2TWR0ODdKcERobnZPUWk2aWpjV2w1Xy1KWHpGeHR2UWxBdjVSR2VMbkhFZHNDNnhIaHVUZm82OWF5RWptNG5QbDlWTkZsR29CcmNQc0RPTHphZ0xSdFlKQndoaWNpbDFTcnR6UWlwamtLZw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEdWRMVGVad0hwMEo2Q0JHcmpzb0J1NWpSNUFkcURYTGFvVzBJVEVmOHJmMmZENnpoMVlZWi1wUGhPUTI3OWllZkFISEJ4aUd6bGUzT3BOQ1pkdUNRVk84YTdxZkk0bzVLNEJzdzJTN0xGa3Nz?oc=5",
         "date": "Sat, 28 Nov 2026 02:11:00 GMT",
         "source": "読売新聞"
-      },
-      {
-        "title": "沖縄・尖閣諸島周辺に4隻の中国船 40日連続、いずれも機関砲搭載 海保巡視船が警告 - 産経ニュース",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzNGRLZGZFZVZ3R2doNU5HZldNblpRRjFic2dvZ0QyRXk5ZEgxTkJlQ0JNYlE0djNyMGdSbjhPZDdPRmpBZTZVc3djZ2ptay1GVDNOWXlnSS1NaWR2dUJBdjRMVzdzbWwyNF9WNmNOZFh1MGY4WXc?oc=5",
-        "date": "Thu, 03 Dec 2026 02:05:31 GMT",
-        "source": "産経ニュース"
-      },
-      {
-        "title": "沖縄県石垣市の尖閣諸島沖に侵入した中国海警局の船２隻、領海を出る（読売新聞オンライン） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14STBiLXBGTk4ybU5sTnlOUkV1WGstWkFLTndLR09fME5ibXpScFo1ZmhsRHN5WlBTcS1Lby13UURSQ1g3NWM4X2htXy1QbkpCbHJmN1NYb0RCQko1MWhZaUg0SkJOS3QzX0tFZGhBMFpvSm05ay1zTWtiTFd4U3c?oc=5",
-        "date": "Sat, 28 Nov 2026 02:11:38 GMT",
-        "source": "Yahoo!ニュース"
-      },
-      {
-        "title": "沖縄 中国海警局の船2隻が尖閣諸島沖で日本の領海に侵入 - NHKニュース",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XanBsVjk0Nk1aZjhKWjQwNjRFTExUc2FYS1ZweWZSSGV0djFGX0VZQWJZSENORHpDam9jVThSVl9LU2puOE5TbUtuMEVCekFudmJ5cGt2RVZJeDhYWGp3?oc=5",
-        "date": "Thu, 26 Nov 2026 11:17:00 GMT",
-        "source": "NHKニュース"
       }
     ]
   }
