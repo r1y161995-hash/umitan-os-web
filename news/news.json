@@ -1,18 +1,54 @@
 {
-  "updated_at": "2026-12-24T00:35:26.986712+00:00",
+  "updated_at": "2026-12-24T06:55:53.050932+00:00",
   "topics": {
     "海上保安庁": [
       {
-        "title": "【海上保安官の月収】海上保安学校を卒業した25歳、大型巡視船の乗組員の例は約32万円。では、子ども2人の40歳、巡視艇の「船長」ならいくら？ (LIMO) - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeEtuOGtlNnZCY0I2RS1uVWF5UXlZSnpJMVdjYlB3MUFYNFJYcjNVM3NNUTlYaFNEYkhDUG1fY2t1R2h5d29uVmpublZBTWE3QTh5MDEzZlNnMXF4eDltMDJJUnRtTDJrZzNuc2dZbi1ycGpxNWRCeVloczU4bndPbmlzMGwxang4QVZldGdn?oc=5",
-        "date": "Wed, 23 Dec 2026 05:59:00 GMT",
-        "source": "Yahoo!ニュース"
+        "title": "巡視船高機能化や無人アセット導入など新たな政府の海上保安能力強化の方針決定 海保予算 2031年度までに約2000億円増額へ - TBS NEWS DIG",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOFNWeVkxZzhLaXM0cTYxMkx5aXBVaHR2TE5WOUpXa0NaQ3NHVmpoUFZyS3RWcGQtZXRZVkZrSXJLME5PM2VqeGg2NWJjc0l1ZlgwbHR5VQ?oc=5",
+        "date": "Thu, 24 Dec 2026 04:22:22 GMT",
+        "source": "TBS NEWS DIG"
       },
       {
-        "title": "三重：三重・大紀の漁師６人表彰 尾鷲海保 海転落の２人救助：地域ニュース - 読売新聞",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ob2ZXSE55YWtkT0ZZSWMwRFVnekxHMXNBSVRWTHF6SGgxcVlRVU9ERXpoSzJFWkkyY3B2Tk9taUh4TWxLVEt6amh1TE5pQkhPTnJtMldHUHRCdmFQYXhXVDFFdllxZGl1YzRJTVlR?oc=5",
-        "date": "Wed, 23 Dec 2026 20:00:00 GMT",
-        "source": "読売新聞"
+        "title": "海上保安庁予算、5年で67%増へ 高市早苗首相「年5000億円に」 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45QmpueUI2ZUI0VXZYRm9iSGRPa0JjRkhSblI0V2l4OWgzd1JsdUkzbXRGOWcxaVlWVHFObTc5TDlDR1NNUzBZX1RxQnVGVnhUem1ldW5PbjBMUHNONExSTWFfSi1QVDI0aHJmMQ?oc=5",
+        "date": "Thu, 24 Dec 2026 02:30:41 GMT",
+        "source": "日本経済新聞"
+      },
+      {
+        "title": "【速報】海保、日当不正受給の船長152人刑事告発 - 47NEWS",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBobm5fR0liUEx5SFBqcTNJRVMyYTkyMWVLQWh5VnFtN3phZVNzSklKemNnM29aSmc0OWZJOHRrWWdPOG1rY09SUXJEdw?oc=5",
+        "date": "Thu, 24 Dec 2026 05:44:02 GMT",
+        "source": "47NEWS"
+      },
+      {
+        "title": "海保予算、５年で１．６倍＝日本周辺、中国威圧に対応 - 時事通信ニュース",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xdTJKRWJvTzVYRkRGZmxzTUhKRkFXRWUtYzBBdVdOeWg4VTc2WEFzWG1UajZOMWNsU2hjbWtiWV9Kb19QZGVNSG9ma1RMY0RrSTdubg?oc=5",
+        "date": "Thu, 24 Dec 2026 06:08:00 GMT",
+        "source": "時事通信ニュース"
+      },
+      {
+        "title": "海保、日当不正受給の船長１５２人刑事告発 - 京都新聞デジタル",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tT2JBV041V2Fhd3lmem9pM2loY2cxamFIX2VKc3Y3Rlcwc3ZNZWFmNkxCaXNFeDBYNVVnTjB3UHBvUDNORXZ3cWl5NzNnODAxRzdYdW9jU2w?oc=5",
+        "date": "Thu, 24 Dec 2026 05:44:02 GMT",
+        "source": "京都新聞デジタル"
+      },
+      {
+        "title": "海保、船長152人を刑事告発 不正受給の詐欺容疑 - 北海道新聞デジタル",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5naFdjSXJTWEVXa08zdlN1SllXV0ZKUXp0UGcwR01GWV91SzFZVzJhbFdnNjNfbWpqVnlSQm1PekZ3eHJuUlBhbzF0bVdpMTBHa0VnY3pIUGNwUQ?oc=5",
+        "date": "Thu, 24 Dec 2026 06:35:19 GMT",
+        "source": "北海道新聞デジタル"
+      },
+      {
+        "title": "海上保安庁の看板＝東京・霞が関 - 海保、船長152人を刑事告発 不正受給の詐欺容疑 - 写真・画像(1/1) - 西日本新聞me",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wZ1l0emxZNXBOZ3ZySXRsSm5QNmhPT0hpRnBEdkFxYUxJeHllQlRFZnZvYnVNa29fWGdrUE1hbndtbU9rRTNwT2VmZnc4dVI3d0YwX2FLaw?oc=5",
+        "date": "Thu, 24 Dec 2026 06:47:30 GMT",
+        "source": "西日本新聞me"
+      },
+      {
+        "title": "次回モニター街宣📣 - 選挙ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FNXpQRmoza0hNeXY4N1RPckJXSGVKT01YX2FRa2t3UHBqLU1jU21IZkJJSGtET3pPQk1xSlZKYkUyNlUxWEpITHFxZTR6SzhlZ1phdHJGMEhyeGVkaEhn?oc=5",
+        "date": "Thu, 24 Dec 2026 03:56:22 GMT",
+        "source": "選挙ドットコム"
       },
       {
         "title": "海上保安大学校の練習船「いつくしま」を見学する「海保まるわかりセミナー」、1月17日に神戸で開催 参加者を事前募集 - フネコ - Funeco",
@@ -21,49 +57,19 @@
         "source": "フネコ - Funeco"
       },
       {
-        "title": "[連載]辺野古に集う活動家たち② 船上から抗議・海保に拘束を見学、たびたび目撃 抗議船へ乗船、通常学生は汀間漁港から - 沖縄八重山日報",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EdnJQOGRNTnpYTEJpaFlwVTVaaXRGdXlVVy1lT1FqLV92cWtvdTRzakFPQW5hTnRXR3gyUjZDZlJpbk5xV1BsdE95NlJyNzhBMFRtRl9QUGI?oc=5",
-        "date": "Wed, 23 Dec 2026 13:01:30 GMT",
-        "source": "沖縄八重山日報"
-      },
-      {
-        "title": "21歳の女性海上保安官に密着 最新鋭の大型巡視船「ひろしま」に乗り組む いざとなれば尖閣諸島へも出動 - FNNプライムオンライン",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrRXdlMmtqckp0OHdmM2h6TEtYMnJtVVlPTklnVWJwVk9wZTVwSmg2X2diUUs3R3NSYjdUSXlndVlGelp6TmpIQWlySWtKdw?oc=5",
-        "date": "Tue, 22 Dec 2026 09:42:00 GMT",
-        "source": "FNNプライムオンライン"
-      },
-      {
-        "title": "卑わいな行為と傷害疑い 海保職員を不起訴 小樽区検 - 北海道新聞デジタル",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55VjJObGZCcVFNdGlONXJDdVRESDlxMGctNlFLV0JYYm15N2pWcjMyTHVvSUxWVGt4OE9GaWVqTlZXdVgxcXMxeU1sNDV6STJLQjhiMDVmQTRIZw?oc=5",
-        "date": "Wed, 23 Dec 2026 06:06:47 GMT",
-        "source": "北海道新聞デジタル"
-      },
-      {
-        "title": "正しく復唱した海保機なぜ滑走路へ 特集・羽田衝突事故JTSB報告書案 - Aviation Wire",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JcHh6MzBWSGtZWEZlUjc2RklFNTVrUFVvSHBBeFRVeVA2Y2s0QlhxMUxQTTl1SVB1dC05SzA1Rkc1bGN1eXc0c0JwTF91S3FEVHNZY3hR?oc=5",
-        "date": "Thu, 17 Dec 2026 23:55:00 GMT",
-        "source": "Aviation Wire"
-      },
-      {
-        "title": "年末年始前に海保などフェリー特別警戒 茨城 大洗港 - NHKニュース",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSdGlod0tsTnJMN195Q3FkRTRRZ0JyRkRyWkV0YWtwWUdJOEd1amxFcklyeHc1aEYtREtlYkVzYmZUZkQxT29CcXN5VjExcTROdVQxN2tpSGw4WXczWnZz?oc=5",
-        "date": "Wed, 23 Dec 2026 02:27:00 GMT",
-        "source": "NHKニュース"
-      },
-      {
-        "title": "海難事故に備え 上越海保と消防が合同潜水訓練 - 上越妙高タウン情報",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kRDlUSlJpVllCMFR1djhSYkxYTFVOTkRsUFVDVWczTGpuRnFFZUVSNDZ5V3dQVnNhS1huMTc3cWg4SS1LSlNsMjNLNTVpYkE2Q2F4ZUlR?oc=5",
-        "date": "Sun, 20 Dec 2026 08:29:00 GMT",
-        "source": "上越妙高タウン情報"
-      },
-      {
-        "title": "【お知らせ】海上保安庁との共同訓練について - 防衛省",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44N3MzYkg2bXg2Z1ZuR3FQa2pnSzQyWlpDbGtOaFVPZlJIV0J4M2ExSm1WTExqTHVLMTBYQVM4NThoVS03Y2hrb2JfXzM2Vm1oakFQTlVmWG9LbE1FMXowTQ?oc=5",
-        "date": "Fri, 04 Dec 2026 08:00:00 GMT",
-        "source": "防衛省"
+        "title": "海上保安庁が船長152人を刑事告発 航海日当の不正受給で詐欺容疑 (2026年12月24日掲載) - ライブドアニュース",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94U0VYVWk2MjY0MmgwaUdXeHQ5alNOMUROSXFsbzRlaUQ5bVk3S3BCMklXMGVPb3dlUmpMMGhULUFtQ2xydG1mZVNQRktaNTNoQkhiaEprVjRDTjJ6eGc?oc=5",
+        "date": "Thu, 24 Dec 2026 06:27:46 GMT",
+        "source": "ライブドアニュース"
       }
     ],
     "尖閣諸島": [
+      {
+        "title": "尖閣周辺に機関砲搭載の中国海警船 61日連続 - 産経ニュース",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GUl92a2IzR2hZYndhOU9pYmxDa0E1TTU1UHJLLWNCTGhDZUhURWdrRHFGT090ZHVNc2FGTmdMMzdzRFJDQzJtYjAtQWwweWRKOUlWaUlNMEkwV0tTLV91UW53aVNzcTRodDZaSzQyMVdZUXZzTXc?oc=5",
+        "date": "Thu, 24 Dec 2026 03:45:43 GMT",
+        "source": "産経ニュース"
+      },
       {
         "title": "いざとなれば尖閣諸島へも出動 21歳の女性海上保安官に密着 最新鋭の大型巡視船「ひろしま」に乗り組む（テレビ新広島） - Yahoo!ニュース",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6M1hSS2E4c0ZlOWFObTVWVGdyNnVVVmlpcTBzVzMydFExNzltVGRESDkwa29DV2NrTnhaS01UYXRsbkN3aXliaGUyQjMwMWQ4dDJIdHBVWFFrUUIxcWp6NGlRcDYyS3RJV3ZPd09lM2pzNl9oaHdEd0NPcGpaOWs?oc=5",
@@ -71,14 +77,8 @@
         "source": "Yahoo!ニュース"
       },
       {
-        "title": "尖閣諸島周辺に中国船4隻 60日連続 - 産経ニュース",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1obmk1c09LODJZcS01N1phUXo5UFZES3RjY09xSjd1VlJkSUdpNHFIOFJPM1VfdDFPbXJ6OW5YeV9LWC15dUFab2RpNjhmbGZ3RkJKZUstSmJQY21BMEY4c1NwNFVzbGxneVdneUxxakVRYTR2Qmc?oc=5",
-        "date": "Wed, 23 Dec 2026 01:50:17 GMT",
-        "source": "産経ニュース"
-      },
-      {
         "title": "いざとなれば尖閣諸島へも出動　21歳の女性海上保安官に密着　最新鋭の大型巡視船「ひろしま」に乗り組む - ｄメニューニュース",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ZC1sd1FjbFpGUzdPTVpLNm1seWhpUlJlbl9ZeFExR2ctYVhqZmROQzRHRlc5c1dteE1yanVDRnRJTXozZy0tWjFKOWRET0xjMTNnTEluWlBfNFJxLWViMDllU0NNeXRSRHVhSUphcW9UcTdtelHSAXJBVV95cUxPcUVvajNUUjBZQmRDRi0wc05GSEVya2tHU0s1dFlHdlY2RDVRNzhSTlQxeGdTUnpGekFWNzlCbXBVTW9YWnJNZ2FRMFMtbktqVFh6REhFUFZNbXhldVhUU0hiY2xzMDh5aTQxRTQzWVJ0U2c?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FbFdsVHF4QVE1LXc4OXhGbGJfdnlUeXNvSTRXa2o3LWFOdGx5eHpXTHVza1RSOFlxMXRaNzAtc1FPcWlHTlJicWdyQ3pueGhlUXVpXzM2RHZaVm1Ca214aHhqNnd4blBMWURta2pwNjRpMlB0T1HSAXJBVV95cUxPcUVvajNUUjBZQmRDRi0wc05GSEVya2tHU0s1dFlHdlY2RDVRNzhSTlQxeGdTUnpGekFWNzlCbXBVTW9YWnJNZ2FRMFMtbktqVFh6REhFUFZNbXhldVhUU0hiY2xzMDh5aTQxRTQzWVJ0U2c?oc=5",
         "date": "Tue, 22 Dec 2026 22:00:00 GMT",
         "source": "ｄメニューニュース"
       },
@@ -89,16 +89,16 @@
         "source": "Yahoo!ニュース"
       },
       {
+        "title": "尖閣諸島周辺に中国船4隻 60日連続 - 産経ニュース",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1obmk1c09LODJZcS01N1phUXo5UFZES3RjY09xSjd1VlJkSUdpNHFIOFJPM1VfdDFPbXJ6OW5YeV9LWC15dUFab2RpNjhmbGZ3RkJKZUstSmJQY21BMEY4c1NwNFVzbGxneVdneUxxakVRYTR2Qmc?oc=5",
+        "date": "Wed, 23 Dec 2026 01:50:17 GMT",
+        "source": "産経ニュース"
+      },
+      {
         "title": "尖閣周辺、接続水域に中国海警局の船4隻 58日連続 - 産経ニュース",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02SWhqZzY2eTNZU2lIUEZ4TEpHR3ZrdjM1UnVWVm9zQXhtVHVWTktKeDkzRllVa3JWcHlhNGVqY0hJaUl0b2lwZXBYUlI0ZkJxY1FWTzFxeXFsYTRncGxDUG5MY0tSenp5WGpoNmxFQmszNlpIYnc?oc=5",
         "date": "Mon, 21 Dec 2026 01:33:33 GMT",
         "source": "産経ニュース"
-      },
-      {
-        "title": "21歳の女性海上保安官に密着 最新鋭の大型巡視船「ひろしま」に乗り組む いざとなれば尖閣諸島へも出動 - FNNプライムオンライン",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrRXdlMmtqckp0OHdmM2h6TEtYMnJtVVlPTklnVWJwVk9wZTVwSmg2X2diUUs3R3NSYjdUSXlndVlGelp6TmpIQWlySWtKdw?oc=5",
-        "date": "Tue, 22 Dec 2026 09:42:00 GMT",
-        "source": "FNNプライムオンライン"
       },
       {
         "title": "ロシア艦艇が尖閣諸島周辺の接続水域を航行 ヘリの離陸も確認 - NHKニュース",
@@ -119,10 +119,10 @@
         "source": "miyakoshinpo.com"
       },
       {
-        "title": "沖縄・尖閣諸島周辺に機関砲搭載の中国船 56日連続、海保巡視船が警告 - 産経ニュース",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5dktnSnM0TlpaRjRvb2doZ3pvLXNBU3o1VWo0NjVDVTNjdG1PUWp2Nnc2a3lMeVhlRGxJNEtNUmpQb3dYdGdCaUhoWTlCeU9xdTNsOWU5YlVTdERwOTFUVjdGR0xDNzBBTnpocWRweHdmdE9MT3c?oc=5",
-        "date": "Sat, 19 Dec 2026 02:10:04 GMT",
-        "source": "産経ニュース"
+        "title": "ロシア艦艇が尖閣諸島周辺を航行、ヘリが飛び立つ…空自戦闘機がスクランブル - 読売新聞",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jVmJ1eTRWNHBoSkRGRjVPdzJUWl9Oa1UzNlJTUm5KNWhoeXhESVZfSlBMOFpNVEszdzE3T1czcjEwQVlxUVVUVHFOak1OT3VwY1dsZXZZWmdfRW1CTmRYZFFRSUlsQQ?oc=5",
+        "date": "Fri, 04 Dec 2026 08:00:00 GMT",
+        "source": "読売新聞"
       }
     ]
   }
