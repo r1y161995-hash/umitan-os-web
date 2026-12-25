@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:59:31.456897+00:00",
+  "updated_at": "2026-12-25T23:46:17.867186+00:00",
   "topics": {
     "海上保安庁": [
       {
@@ -7,6 +7,12 @@
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nMXV2eVY1NExQdmFEanVMaGJuR2ZBbzdXOGVNaGpIZjZpOWdxVnpGNFRjUFBEbVlXT0ZuTTNmYWx2dFg2VzJ4YVFhM3VzMGdL?oc=5",
         "date": "Thu, 24 Dec 2026 09:35:57 GMT",
         "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "京都府北部の港で自衛隊や海上保安庁が「訓練」 政府と府などが確認事項を取り交わす - 京都新聞デジタル",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pVExSQ3ZiRk13cklwT0Q3RkEtTGVCOGFEZUJ1X0ZTSnpuWHFEYzVGd3Y1TXd2elZvd0Jsd25PSmVkd2JEbzVjYVpmR0lpSmNXNnpkRkFYUDU?oc=5",
+        "date": "Fri, 25 Dec 2026 20:15:00 GMT",
+        "source": "京都新聞デジタル"
       },
       {
         "title": "「特定利用空港・港湾」に新潟・神戸など指定 自衛隊・海保活用に３５施設追加 - 時事ドットコム",
@@ -27,10 +33,10 @@
         "source": "日本経済新聞"
       },
       {
-        "title": "集落孤立を想定、青森海保と県警が初の訓練｜青森県｜青森ニュース｜Web東奥 - 東奥日報社",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aQWxHNXkxMU5jR3FVdVFaQklJaTFtdzM3VHV0ZnFaWWJtRlNPcWl5ZlRmcDF0YzRjYTRXWmtsNEVEU1YxWXBHOEdGY0Z5Qm1GZnNrU1QxaG4?oc=5",
-        "date": "Fri, 25 Dec 2026 00:00:00 GMT",
-        "source": "東奥日報社"
+        "title": "宮城：【記者ノート２０２６】海藻の品質復活願う 海保重油流出問題 ：地域ニュース - 読売新聞",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tUmJyU3d1Tm9Ya1czbFJQOE9KR1V4TnM2UzVLS19Fcl9weEFtcVJEU1VDcm90WWRlZ3hLNkJsaTlLaUdWcXk1UFFsM0tQYlJqQVhMMDhqZWVfaEN4SEF4UmNlUGRWYnh4eWdvMmw1UFdiUQ?oc=5",
+        "date": "Fri, 25 Dec 2026 20:00:00 GMT",
+        "source": "読売新聞"
       },
       {
         "title": "香川県の柏島にプレジャーヨットが乗り揚げ 韓国に移動中 けが人・油の流出なし - KSBニュース",
@@ -39,28 +45,22 @@
         "source": "KSBニュース"
       },
       {
-        "title": "海上保安庁 「航海日当」不正受給で船長ら152人を刑事告発 - NHKニュース",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsemVEZXQtWFhzdjFGNEw2ZGtrOE0tRTNxVWgtSHJUNFBRelJudTdCd296MHI5OThQbndpT3o3blhsaGVPdlBFZjNNazFoZ09nVWxZZUhZOFJuNXhoaXBZ?oc=5",
-        "date": "Thu, 24 Dec 2026 15:09:47 GMT",
-        "source": "NHKニュース"
+        "title": "集落孤立を想定、青森海保と県警が初の訓練｜青森県｜青森ニュース｜Web東奥 - 東奥日報社",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aQWxHNXkxMU5jR3FVdVFaQklJaTFtdzM3VHV0ZnFaWWJtRlNPcWl5ZlRmcDF0YzRjYTRXWmtsNEVEU1YxWXBHOEdGY0Z5Qm1GZnNrU1QxaG4?oc=5",
+        "date": "Fri, 25 Dec 2026 00:00:00 GMT",
+        "source": "東奥日報社"
       },
       {
         "title": "巡視船高機能化や無人アセット導入など新たな政府の海上保安能力強化の方針決定 海保予算 2031年度までに約2000億円増額へ - TBS NEWS DIG",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOFNWeVkxZzhLaXM0cTYxMkx5aXBVaHR2TE5WOUpXa0NaQ3NHVmpoUFZyS3RWcGQtZXRZVkZrSXJLME5PM2VqeGg2NWJjc0l1ZlgwbHR5VQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMmRvenBYWXBRZnBleGRFRk9YTk1ycDRUZ0otcXdsRlJIMnZWYUROWHBabE1GU2JrSXBOXzVNQk9WNDI3ZlV5R1pWRFBqM2NqU3VxbEUxY0RSeEdXaFNRb2tSUk5KeEtuV282M1o1bzJrNTdnMVlWSjNxWWxqYnVxRDlzMFVmaUhobWJHZA?oc=5",
         "date": "Thu, 24 Dec 2026 04:22:22 GMT",
         "source": "TBS NEWS DIG"
       },
       {
-        "title": "新たな「海上保安能力強化に関する方針」を決定 防衛省・自衛隊との連携深化など（12月24日） - J ディフェンス ニュース",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ncmpFcXpTN0hhdFAyMmMyYmtISVpuNnhUYVVjUmthV2ROWWtFWUQtVnA5dDFVSmZWcTdNRnIwWGhjT3ZONGoxcDhJNEFmSEN2Y3RDdzB2anNWZkNQ?oc=5",
-        "date": "Fri, 25 Dec 2026 07:00:00 GMT",
-        "source": "J ディフェンス ニュース"
-      },
-      {
-        "title": "【速報】神戸空港「特定利用空港」に指定決定 災害など有事の際に自衛隊や海保が離着陸可能に 神戸市 - 日テレNEWS NNN",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUHVWRk43SFBOWGZ2TGFhNVRnMWpTSU8wYnBLSGtrMGh4UUlOQlRNUk1uOXU5aE41bTI0VmN0d2dmV1MtZUZrZG5KWkxKT1I3YjM0RmRKM3VTVENCMG9SaERhOHdOTkd5N3ptSmdBVUJ4UElyVk1DSlpMRWpFaXlfRmVpbU1USzA?oc=5",
-        "date": "Fri, 25 Dec 2026 08:35:01 GMT",
-        "source": "日テレNEWS NNN"
+        "title": "海上保安庁 「航海日当」不正受給で船長ら152人を刑事告発 - NHKニュース",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsemVEZXQtWFhzdjFGNEw2ZGtrOE0tRTNxVWgtSHJUNFBRelJudTdCd296MHI5OThQbndpT3o3blhsaGVPdlBFZjNNazFoZ09nVWxZZUhZOFJuNXhoaXBZ?oc=5",
+        "date": "Thu, 24 Dec 2026 15:09:47 GMT",
+        "source": "NHKニュース"
       }
     ],
     "尖閣諸島": [
@@ -77,10 +77,10 @@
         "source": "産経ニュース"
       },
       {
-        "title": "いざとなれば尖閣諸島へも出動 21歳の女性海上保安官に密着 最新鋭の大型巡視船「ひろしま」に乗り組む（テレビ新広島） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeHlJMjhidDhkdlVQaFFSTnc4S193aDhJVG5IUDc4ZWRJS3p5b2p2T0RIQk9pOVp1ajNWOFd1OGVFdGlzUE56T1p6WUp1OXFRMWVVa3BBSVFBM0s3MjQ3bmNWMWRkTlhfM01qY3ZqM3ExQTBUWWRjdGFHSy1yc2tibl9JZkdPMXNp?oc=5",
-        "date": "Tue, 22 Dec 2026 22:00:01 GMT",
-        "source": "Yahoo!ニュース"
+        "title": "いざとなれば尖閣諸島へも出動　21歳の女性海上保安官に密着　最新鋭の大型巡視船「ひろしま」に乗り組む - ｄメニューニュース",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FbFdsVHF4QVE1LXc4OXhGbGJfdnlUeXNvSTRXa2o3LWFOdGx5eHpXTHVza1RSOFlxMXRaNzAtc1FPcWlHTlJicWdyQ3pueGhlUXVpXzM2RHZaVm1Ca214aHhqNnd4blBMWURta2pwNjRpMlB0T1HSAXJBVV95cUxPcUVvajNUUjBZQmRDRi0wc05GSEVya2tHU0s1dFlHdlY2RDVRNzhSTlQxeGdTUnpGekFWNzlCbXBVTW9YWnJNZ2FRMFMtbktqVFh6REhFUFZNbXhldVhUU0hiY2xzMDh5aTQxRTQzWVJ0U2c?oc=5",
+        "date": "Tue, 22 Dec 2026 22:00:00 GMT",
+        "source": "ｄメニューニュース"
       },
       {
         "title": "いざとなれば尖閣諸島へも出動 21歳の女性海上保安官に密着 最新鋭の大型巡視船「ひろしま」に乗り組む (テレビ新広島) - Yahoo!ニュース",
@@ -95,10 +95,16 @@
         "source": "産経ニュース"
       },
       {
-        "title": "いざとなれば尖閣諸島へも出動　21歳の女性海上保安官に密着　最新鋭の大型巡視船「ひろしま」に乗り組む - ｄメニューニュース",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ZC1sd1FjbFpGUzdPTVpLNm1seWhpUlJlbl9ZeFExR2ctYVhqZmROQzRHRlc5c1dteE1yanVDRnRJTXozZy0tWjFKOWRET0xjMTNnTEluWlBfNFJxLWViMDllU0NNeXRSRHVhSUphcW9UcTdtelHSAXJBVV95cUxPcUVvajNUUjBZQmRDRi0wc05GSEVya2tHU0s1dFlHdlY2RDVRNzhSTlQxeGdTUnpGekFWNzlCbXBVTW9YWnJNZ2FRMFMtbktqVFh6REhFUFZNbXhldVhUU0hiY2xzMDh5aTQxRTQzWVJ0U2c?oc=5",
-        "date": "Tue, 22 Dec 2026 22:00:00 GMT",
-        "source": "ｄメニューニュース"
+        "title": "いざとなれば尖閣諸島へも出動 21歳の女性海上保安官に密着 最新鋭の大型巡視船「ひろしま」に乗り組む（テレビ新広島） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeHlJMjhidDhkdlVQaFFSTnc4S193aDhJVG5IUDc4ZWRJS3p5b2p2T0RIQk9pOVp1ajNWOFd1OGVFdGlzUE56T1p6WUp1OXFRMWVVa3BBSVFBM0s3MjQ3bmNWMWRkTlhfM01qY3ZqM3ExQTBUWWRjdGFHSy1yc2tibl9JZkdPMXNp?oc=5",
+        "date": "Tue, 22 Dec 2026 22:00:01 GMT",
+        "source": "Yahoo!ニュース"
+      },
+      {
+        "title": "令和9年「尖閣諸島開拓の日」式典について - 石垣市",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUTkwU1dQeXRlbnppUkd5eDN6YklkV1UyaWZLcC1QYlVIS1ItekU0c1VZMkNvVW9UWmtZdTVpZlJ4aWw1WS1mNnd2SzRQUFpBc0cta1o4aEF2SUh0d0xCbGNoak8td0FEU1JZTHZlWHJxNFFqR24zZ3VoUUUzMmJDOWF0dUstbGFPZVU0SUJsOExQMG5kc3E4?oc=5",
+        "date": "Fri, 25 Dec 2026 19:50:11 GMT",
+        "source": "石垣市"
       },
       {
         "title": "尖閣諸島周辺に中国船4隻 60日連続 - 産経ニュース",
@@ -107,21 +113,15 @@
         "source": "産経ニュース"
       },
       {
+        "title": "尖閣諸島、日本の領有は正当 - 日本共産党横浜市議団",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43aVpBS21Ca0g2LS02ZW5hT09WaWhMek1salhfU0R6b2pKV0RhdU1keUJhandkNmRIOS1FeHJ2UEpQc0RWQXBfRjZYc1o?oc=5",
+        "date": "Wed, 23 Dec 2026 09:10:54 GMT",
+        "source": "日本共産党横浜市議団"
+      },
+      {
         "title": "尖閣諸島・大正島沖に侵入、砲を搭載した中国海警局の船２隻が領海を出る…海保の巡視船が退去要求 - 読売新聞",
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oRVJHMFBzTkZ2M2pXaXdOVlJuQUc2NHQwc3JHYWFaUmNMdDB2VEdwTDZkTTNra3NYTHBDLXhDVl9wZzJMNGpHUmlnVXlzRzd6azZTeWs4SGgxenhueU93a2lBMzlSTkJERFVnUjlHanpFWjc2?oc=5",
         "date": "Wed, 09 Dec 2026 08:00:00 GMT",
-        "source": "読売新聞"
-      },
-      {
-        "title": "ロシア艦艇が尖閣諸島周辺の接続水域を航行 ヘリの離陸も確認 - NHKニュース",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RMUNmc2kwQUM1eWJrek9HUjM4QzJBUUVUZ2RIWFdRV1poSE5OenVrSWJ0RHBEWVNoQkh0d2pRaGFCRjQ4VjB0UzhMV29VOUJyVVh5WHBMWXdubDZGYl9r?oc=5",
-        "date": "Fri, 04 Dec 2026 08:00:00 GMT",
-        "source": "NHKニュース"
-      },
-      {
-        "title": "ロシア艦艇が尖閣諸島周辺を航行、ヘリが飛び立つ…空自戦闘機がスクランブル - 読売新聞",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jVmJ1eTRWNHBoSkRGRjVPdzJUWl9Oa1UzNlJTUm5KNWhoeXhESVZfSlBMOFpNVEszdzE3T1czcjEwQVlxUVVUVHFOak1OT3VwY1dsZXZZWmdfRW1CTmRYZFFRSUlsQQ?oc=5",
-        "date": "Fri, 04 Dec 2026 08:00:00 GMT",
         "source": "読売新聞"
       }
     ]
