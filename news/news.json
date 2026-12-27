@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:12:42.456744+00:00",
+  "updated_at": "2026-12-27T18:39:33.944052+00:00",
   "topics": {
     "海上保安庁": [
       {
@@ -9,10 +9,22 @@
         "source": "Yahoo!ニュース"
       },
       {
+        "title": "京都北部の海上保安学校の学生が「午前5時台起床」で早朝訓練 冷たい風雨の中でボートこぐ - 京都新聞デジタル",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95RTFrdkQzU2ZZTXUyR1JlNDNRc3MzNFJfM2FLM0NUcW5iQ0pMXzM2VkZRVnl0QmxGSTdxN09PRnEwZV9QMkdvOHpjZGdXRkRsSjF2VUFVdmE?oc=5",
+        "date": "Sat, 12 Dec 2026 08:00:00 GMT",
+        "source": "京都新聞デジタル"
+      },
+      {
         "title": "海上保安庁予算、5年で67%増へ 高市早苗首相「年5000億円に」 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45QmpueUI2ZUI0VXZYRm9iSGRPa0JjRkhSblI0V2l4OWgzd1JsdUkzbXRGOWcxaVlWVHFObTc5TDlDR1NNUzBZX1RxQnVGVnhUem1ldW5PbjBMUHNONExSTWFfSi1QVDI0aHJmMQ?oc=5",
         "date": "Thu, 24 Dec 2026 02:30:41 GMT",
         "source": "日本経済新聞"
+      },
+      {
+        "title": "虫明漁港沖で漁船同士が衝突 船長1人が尾てい骨の骨折など 漁船の沈没も 岡山 - KSBニュース",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05eTBBMzVXa1FURTA1WDBBbHlQNmxVUXpzR3RPaHFUUFNRTXNadHB2d0NPTlgtYU85Y3V0RGxwRWJXNEJmTjRwc0wyVFlPcFdV?oc=5",
+        "date": "Sun, 27 Dec 2026 09:19:00 GMT",
+        "source": "KSBニュース"
       },
       {
         "title": "【速報】海保、日当不正受給の船長152人刑事告発 - 47NEWS",
@@ -21,22 +33,10 @@
         "source": "47NEWS"
       },
       {
-        "title": "本日は初めての試み、モニター街宣でした！ - 選挙ドットコム",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hLVZTcGJjOHY0REhpYW9kVEtKZkEwV2Y0WUlSWUtQSUZiaEU4UFB1Ymc2Zk4tQnpoQU91VnVqd0YtTmQ5cmdOazRDeExoa2dJQmV2c2lBa0ZESFRUeWlR?oc=5",
-        "date": "Sun, 27 Dec 2026 04:49:30 GMT",
-        "source": "選挙ドットコム"
-      },
-      {
         "title": "集落孤立を想定、青森海保と県警が初の訓練｜青森県｜青森ニュース｜Web東奥 - 東奥日報社",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aQWxHNXkxMU5jR3FVdVFaQklJaTFtdzM3VHV0ZnFaWWJtRlNPcWl5ZlRmcDF0YzRjYTRXWmtsNEVEU1YxWXBHOEdGY0Z5Qm1GZnNrU1QxaG4?oc=5",
         "date": "Fri, 25 Dec 2026 00:00:00 GMT",
         "source": "東奥日報社"
-      },
-      {
-        "title": "巡視船高機能化や無人アセット導入など新たな政府の海上保安能力強化の方針決定 海保予算 2031年度までに約2000億円増額へ - TBS NEWS DIG",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMmRvenBYWXBRZnBleGRFRk9YTk1ycDRUZ0otcXdsRlJIMnZWYUROWHBabE1GU2JrSXBOXzVNQk9WNDI3ZlV5R1pWRFBqM2NqU3VxbEUxY0RSeEdXaFNRb2tSUk5KeEtuV282M1o1bzJrNTdnMVlWSjNxWWxqYnVxRDlzMFVmaUhobWJHZA?oc=5",
-        "date": "Thu, 24 Dec 2026 04:22:22 GMT",
-        "source": "TBS NEWS DIG"
       },
       {
         "title": "海上保安庁 「航海日当」不正受給で船長ら152人を刑事告発 - NHKニュース",
@@ -45,22 +45,22 @@
         "source": "NHKニュース"
       },
       {
+        "title": "巡視船高機能化や無人アセット導入など新たな政府の海上保安能力強化の方針決定 海保予算 2031年度までに約2000億円増額へ - TBS NEWS DIG",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMmRvenBYWXBRZnBleGRFRk9YTk1ycDRUZ0otcXdsRlJIMnZWYUROWHBabE1GU2JrSXBOXzVNQk9WNDI3ZlV5R1pWRFBqM2NqU3VxbEUxY0RSeEdXaFNRb2tSUk5KeEtuV282M1o1bzJrNTdnMVlWSjNxWWxqYnVxRDlzMFVmaUhobWJHZA?oc=5",
+        "date": "Thu, 24 Dec 2026 04:22:22 GMT",
+        "source": "TBS NEWS DIG"
+      },
+      {
         "title": "「特定利用空港・港湾」に新潟・神戸など指定 自衛隊・海保活用に３５施設追加 - 時事ドットコム",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ndi1SOFREcWFPMTRGZk9oZnRNMXQ4MjNEbkxrV3dnRGhYWDRFemd5TUpLcTlxSDhRTGFnN1RDcDhzWlNsODh6UlJta0JQeEJXS09hV3Z6UEdXUFZiZFRiV0pTSQ?oc=5",
         "date": "Fri, 25 Dec 2026 07:44:00 GMT",
         "source": "時事ドットコム"
       },
       {
-        "title": "海保、2027年度予算は前年比39％増の4120億円 中国海警船の活動拡大受け能力強化へ - 沖縄タイムス社",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RS2duT280UC00dVJQSUdURF9SaXo5U0w4RDdNVi1mZ0V1LW1CdkNCREY1TUUzSm5qcWkxLXdUQUg2V2hhNUo3bXBneldVN3RGLXphVmdDY2xZdDJ6dVE?oc=5",
-        "date": "Fri, 25 Dec 2026 23:57:00 GMT",
-        "source": "沖縄タイムス社"
-      },
-      {
-        "title": "海保、船長152人を刑事告発 不正受給の詐欺容疑（共同通信） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nYXVuLXZyX3ZWdV9HcnBVdWJVeTk0SnZZZ3otSnpsTGpPMWd5cGZrRlhnTmVTNk9NWUdHWWpCUHFkQm1kTldlODZubHVVc1ZWTEx3R2gwLTNMb0VsU1gzRFpCT2xOZm9VM2xhU0d3WGJQVWxKdmUydHZJVXpoeTQ?oc=5",
-        "date": "Thu, 24 Dec 2026 06:27:22 GMT",
-        "source": "Yahoo!ニュース"
+        "title": "今日は年内最後のポス活！ - 選挙ドットコム",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oUFJpT3lQc0ZITTVFT1hhVlBZcmhnVmZBRlVEYkJYS2dvZVJsNUpQbnR2NEgtTWMxZmktejR0UzVLMjJjeS1lYW52Uk0xZnh4aDQ4YVM1RGY4dUlURTU0?oc=5",
+        "date": "Sun, 27 Dec 2026 08:07:38 GMT",
+        "source": "選挙ドットコム"
       }
     ],
     "尖閣諸島": [
